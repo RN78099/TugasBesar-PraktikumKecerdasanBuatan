@@ -1,0 +1,29 @@
+{
+  "peta": [
+    "S....LL....#...",
+    ".###.LL.##.#.T.",
+    ".T.#....#......",
+    "...#.BBB#..LL..",
+    ".#...BTB...LL#.",
+    ".#.###.####..#.",
+    ".#...#....T..#.",
+    ".LLL.#.##.##...",
+    ".LTL...#...#.B.",
+    ".LLL.#.#.B...B.",
+    "...#.#...B#.TB.",
+    "##.#.####.#....",
+    "...#....T.#.##.",
+    ".T.....##......",
+    "....BB.....LL.."
+  ],
+  "biaya": {".": 1, "L": 3, "B": 5, "S": 1, "T": 1},
+  "urgensi": [90, 40, 75, 30, 50, 85, 20, 60],
+  "aturan": {"ambang_prioritas": 70, "batas_biaya_tiba": 60, "penalti_per_biaya": 2},
+  "ga": {"populasi": 100, "generasi": 150, "p_crossover": 0.9, "p_mutasi": 0.4, "elit": 2, "turnamen": 3, "seed": 1},
+  "eksperimen_ga": [
+    {"populasi": 10, "generasi": 30, "p_mutasi": 0.05},
+    {"populasi": 20, "generasi": 50, "p_mutasi": 0.2},
+    {"populasi": 60, "generasi": 100, "p_mutasi": 0.2},
+    {"populasi": 100, "generasi": 150, "p_mutasi": 0.4}
+  ]
+}

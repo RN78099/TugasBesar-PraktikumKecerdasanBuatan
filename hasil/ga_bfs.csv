@@ -1,0 +1,5 @@
+kombinasi,populasi,generasi,p_mutasi,terbaik,rata2,std,brute_force,selisih_rata2_%
+K1,10,30,0.05,82,126.2,63.97,76,66.05
+K2,20,50,0.2,76,81.8,4.71,76,7.63
+K3,60,100,0.2,76,80.8,2.68,76,6.32
+K4,100,150,0.4,76,76,0.0,76,0.0
